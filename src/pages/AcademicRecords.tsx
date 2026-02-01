@@ -54,14 +54,14 @@ interface AcademicRecord {
 }
 
 const mockRecords: AcademicRecord[] = [
-  { id: '1', studentId: 'STU-2024-001', studentName: 'Alex Johnson', semester: 'Fall 2024', course: 'Data Structures', marks: 92, grade: 'A', status: 'encrypted', lastAccessed: '2024-01-15' },
-  { id: '2', studentId: 'STU-2024-002', studentName: 'Sarah Williams', semester: 'Fall 2024', course: 'Algorithms', marks: 88, grade: 'B+', status: 'encrypted', lastAccessed: '2024-01-14' },
-  { id: '3', studentId: 'STU-2024-003', studentName: 'Michael Chen', semester: 'Fall 2024', course: 'Database Systems', marks: 95, grade: 'A+', status: 'encrypted', lastAccessed: '2024-01-15' },
-  { id: '4', studentId: 'STU-2024-004', studentName: 'Emily Davis', semester: 'Fall 2024', course: 'Computer Networks', marks: 78, grade: 'B', status: 'encrypted', lastAccessed: '2024-01-13' },
-  { id: '5', studentId: 'STU-2024-005', studentName: 'James Brown', semester: 'Fall 2024', course: 'Operating Systems', marks: 85, grade: 'B+', status: 'encrypted', lastAccessed: '2024-01-15' },
-  { id: '6', studentId: 'STU-2024-006', studentName: 'Lisa Anderson', semester: 'Fall 2024', course: 'Software Engineering', marks: 91, grade: 'A', status: 'encrypted', lastAccessed: '2024-01-14' },
-  { id: '7', studentId: 'STU-2024-007', studentName: 'David Martinez', semester: 'Fall 2024', course: 'Machine Learning', marks: 89, grade: 'B+', status: 'encrypted', lastAccessed: '2024-01-12' },
-  { id: '8', studentId: 'STU-2024-008', studentName: 'Jennifer Taylor', semester: 'Fall 2024', course: 'Cybersecurity', marks: 94, grade: 'A', status: 'encrypted', lastAccessed: '2024-01-15' },
+  { id: '1', studentId: 'STU-2024-001', studentName: 'Arjun Patel', semester: 'Monsoon 2024', course: 'Data Structures', marks: 92, grade: 'A', status: 'encrypted', lastAccessed: '2024-01-15' },
+  { id: '2', studentId: 'STU-2024-002', studentName: 'Sneha Reddy', semester: 'Monsoon 2024', course: 'Algorithms', marks: 88, grade: 'B+', status: 'encrypted', lastAccessed: '2024-01-14' },
+  { id: '3', studentId: 'STU-2024-003', studentName: 'Vikram Singh', semester: 'Monsoon 2024', course: 'Database Systems', marks: 95, grade: 'A+', status: 'encrypted', lastAccessed: '2024-01-15' },
+  { id: '4', studentId: 'STU-2024-004', studentName: 'Ananya Gupta', semester: 'Monsoon 2024', course: 'Computer Networks', marks: 78, grade: 'B', status: 'encrypted', lastAccessed: '2024-01-13' },
+  { id: '5', studentId: 'STU-2024-005', studentName: 'Rahul Verma', semester: 'Monsoon 2024', course: 'Operating Systems', marks: 85, grade: 'B+', status: 'encrypted', lastAccessed: '2024-01-15' },
+  { id: '6', studentId: 'STU-2024-006', studentName: 'Priyanka Nair', semester: 'Monsoon 2024', course: 'Software Engineering', marks: 91, grade: 'A', status: 'encrypted', lastAccessed: '2024-01-14' },
+  { id: '7', studentId: 'STU-2024-007', studentName: 'Aditya Joshi', semester: 'Monsoon 2024', course: 'Machine Learning', marks: 89, grade: 'B+', status: 'encrypted', lastAccessed: '2024-01-12' },
+  { id: '8', studentId: 'STU-2024-008', studentName: 'Kavitha Menon', semester: 'Monsoon 2024', course: 'Cybersecurity', marks: 94, grade: 'A', status: 'encrypted', lastAccessed: '2024-01-15' },
 ];
 
 export default function AcademicRecords() {

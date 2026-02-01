@@ -154,7 +154,7 @@ export default function Login() {
                 <Input
                   id="email"
                   type="email"
-                  placeholder="you@university.edu"
+                  placeholder="you@iitr.ac.in"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   className="pl-10 h-12 bg-secondary/50 border-transparent focus:border-primary"
