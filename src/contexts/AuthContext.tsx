@@ -24,22 +24,22 @@ const AuthContext = createContext<AuthContextType | undefined>(undefined);
 const mockUsers: Record<UserRole, User> = {
   admin: {
     id: 'admin-001',
-    email: 'admin@university.edu',
-    name: 'Dr. Sarah Mitchell',
+    email: 'admin@iitr.ac.in',
+    name: 'Dr. Priya Sharma',
     role: 'admin',
     department: 'Information Security',
   },
   faculty: {
     id: 'faculty-001',
-    email: 'faculty@university.edu',
-    name: 'Prof. James Wilson',
+    email: 'faculty@iitr.ac.in',
+    name: 'Prof. Rajesh Kumar',
     role: 'faculty',
     department: 'Computer Science',
   },
   student: {
     id: 'student-001',
-    email: 'student@university.edu',
-    name: 'Alex Johnson',
+    email: 'student@iitr.ac.in',
+    name: 'Arjun Patel',
     role: 'student',
     department: 'Computer Science',
   },

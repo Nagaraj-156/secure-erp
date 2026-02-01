@@ -57,10 +57,10 @@ const securityStats: SecurityStat[] = [
 ];
 
 const recentEvents = [
-  { id: 1, action: 'Record Access', user: 'Prof. Wilson', time: '2 min ago', type: 'access' },
+  { id: 1, action: 'Record Access', user: 'Prof. Rajesh Kumar', time: '2 min ago', type: 'access' },
   { id: 2, action: 'Key Rotation', user: 'System', time: '15 min ago', type: 'security' },
-  { id: 3, action: 'Login Success', user: 'Dr. Mitchell', time: '32 min ago', type: 'auth' },
-  { id: 4, action: 'Record Update', user: 'Prof. Wilson', time: '1 hour ago', type: 'update' },
+  { id: 3, action: 'Login Success', user: 'Dr. Priya Sharma', time: '32 min ago', type: 'auth' },
+  { id: 4, action: 'Record Update', user: 'Prof. Rajesh Kumar', time: '1 hour ago', type: 'update' },
   { id: 5, action: 'Encryption Check', user: 'System', time: '2 hours ago', type: 'security' },
 ];
 

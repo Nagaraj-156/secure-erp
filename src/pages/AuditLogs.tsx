@@ -44,16 +44,16 @@ interface AuditEvent {
 
 const generateMockEvents = (): AuditEvent[] => {
   const events: AuditEvent[] = [
-    { id: '1', timestamp: '2024-01-15T14:32:15Z', eventType: 'access', action: 'Record Accessed', user: 'Prof. James Wilson', role: 'faculty', resource: 'STU-2024-001', ipAddress: '192.168.1.45', status: 'success', details: 'Viewed academic record for Alex Johnson' },
+    { id: '1', timestamp: '2024-01-15T14:32:15Z', eventType: 'access', action: 'Record Accessed', user: 'Prof. Rajesh Kumar', role: 'faculty', resource: 'STU-2024-001', ipAddress: '192.168.1.45', status: 'success', details: 'Viewed academic record for Arjun Patel' },
     { id: '2', timestamp: '2024-01-15T14:30:00Z', eventType: 'encryption', action: 'Data Encrypted', user: 'System', role: 'system', resource: 'Records Batch #4521', ipAddress: 'internal', status: 'success', details: 'Batch encryption completed for 150 records' },
     { id: '3', timestamp: '2024-01-15T14:28:45Z', eventType: 'key_usage', action: 'Key Rotation', user: 'System', role: 'system', resource: 'Session Token Key', ipAddress: 'internal', status: 'success', details: 'Automated key rotation completed' },
-    { id: '4', timestamp: '2024-01-15T14:25:30Z', eventType: 'auth', action: 'Login Success', user: 'Dr. Sarah Mitchell', role: 'admin', resource: 'Auth System', ipAddress: '192.168.1.100', status: 'success', details: 'Multi-factor authentication passed' },
-    { id: '5', timestamp: '2024-01-15T14:20:00Z', eventType: 'decryption', action: 'Record Decrypted', user: 'Prof. James Wilson', role: 'faculty', resource: 'STU-2024-003', ipAddress: '192.168.1.45', status: 'success', details: 'Authorized decryption for grade update' },
-    { id: '6', timestamp: '2024-01-15T14:15:22Z', eventType: 'update', action: 'Marks Updated', user: 'Prof. James Wilson', role: 'faculty', resource: 'STU-2024-003', ipAddress: '192.168.1.45', status: 'success', details: 'Updated marks from 88 to 92' },
+    { id: '4', timestamp: '2024-01-15T14:25:30Z', eventType: 'auth', action: 'Login Success', user: 'Dr. Priya Sharma', role: 'admin', resource: 'Auth System', ipAddress: '192.168.1.100', status: 'success', details: 'Multi-factor authentication passed' },
+    { id: '5', timestamp: '2024-01-15T14:20:00Z', eventType: 'decryption', action: 'Record Decrypted', user: 'Prof. Rajesh Kumar', role: 'faculty', resource: 'STU-2024-003', ipAddress: '192.168.1.45', status: 'success', details: 'Authorized decryption for grade update' },
+    { id: '6', timestamp: '2024-01-15T14:15:22Z', eventType: 'update', action: 'Marks Updated', user: 'Prof. Rajesh Kumar', role: 'faculty', resource: 'STU-2024-003', ipAddress: '192.168.1.45', status: 'success', details: 'Updated marks from 88 to 92' },
     { id: '7', timestamp: '2024-01-15T14:10:00Z', eventType: 'auth', action: 'Login Attempt', user: 'unknown@external.com', role: 'unknown', resource: 'Auth System', ipAddress: '203.45.67.89', status: 'failure', details: 'Invalid credentials - blocked' },
     { id: '8', timestamp: '2024-01-15T14:05:30Z', eventType: 'system', action: 'HSM Health Check', user: 'System', role: 'system', resource: 'HSM Cluster', ipAddress: 'internal', status: 'success', details: 'All HSM nodes operational' },
     { id: '9', timestamp: '2024-01-15T14:00:00Z', eventType: 'encryption', action: 'Encryption Verified', user: 'System', role: 'system', resource: 'All Records', ipAddress: 'internal', status: 'success', details: 'Integrity check passed for 15,847 records' },
-    { id: '10', timestamp: '2024-01-15T13:55:15Z', eventType: 'key_usage', action: 'Key Access', user: 'Dr. Sarah Mitchell', role: 'admin', resource: 'Master Key', ipAddress: '192.168.1.100', status: 'success', details: 'Administrative key access for audit' },
+    { id: '10', timestamp: '2024-01-15T13:55:15Z', eventType: 'key_usage', action: 'Key Access', user: 'Dr. Priya Sharma', role: 'admin', resource: 'Master Key', ipAddress: '192.168.1.100', status: 'success', details: 'Administrative key access for audit' },
   ];
   return events;
 };
